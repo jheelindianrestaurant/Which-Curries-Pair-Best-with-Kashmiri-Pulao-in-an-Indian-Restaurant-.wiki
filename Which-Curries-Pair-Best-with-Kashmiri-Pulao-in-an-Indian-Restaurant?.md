@@ -2,11 +2,11 @@ Kashmiri Pulao is a fragrant and subtly sweet rice dish that often serves as a h
 
 ![Untitled design - 2025-09-17T145159 456](https://github.com/user-attachments/assets/b4316dfd-3ff2-4319-bc24-3ad437f7571b)
 
-**## Understanding Kashmiri Pulao Flavours**
+## Understanding Kashmiri Pulao Flavours
 
 Kashmiri Pulao typically includes ingredients such as saffron, nuts, and dried fruits, giving it a delicate aroma and mildly sweet taste. Unlike heavily spiced Indian rice dishes, this pulao works best with curries that either enhance its subtlety or provide a flavourful contrast. When selecting a curry, consider the balance between richness, spice level, and creaminess to avoid overpowering the rice, ensuring each bite is both delightful and harmonious.
 
-**## Creamy Curries for Subtle Balance**
+## Creamy Curries for Subtle Balance
 
 A creamy curry with a mild yet flavourful sauce is ideal for pairing with Kashmiri Pulao. Curries with yoghurt, coconut milk, or cream can provide a smooth texture and slightly tangy undertone, complementing the rice without overshadowing its aroma. Popular options include:
 
@@ -16,11 +16,11 @@ A creamy curry with a mild yet flavourful sauce is ideal for pairing with Kashmi
 
 These dishes create a harmonious dining experience, where the rice and curry blend effortlessly in every bite, enhancing the overall enjoyment of the meal.
 
-**## Spicy Curries for Bold Flavour**
+## Spicy Curries for Bold Flavour
 
 For those who enjoy a stronger flavour contrast, spicier curries can enhance the subtly sweet notes of Kashmiri Pulao. Curries that feature robust spices, such as garam masala, cumin, and red chilli, provide a lively taste profile. Pairing spicy curries with sweet rice creates a satisfying balance, making the meal both exciting and comforting for every palate.
 
-**### Suggested Spicy Options**
+### Suggested Spicy Options
 
 * Chicken tikka curry
 * Lamb rogan josh
