@@ -46,7 +46,7 @@ Kashmiri Pulao can transform a meal into a sensory delight when paired with the 
 
 In summary, choosing the proper curry alongside Kashmiri Pulao involves balancing flavours, textures, and spice levels. By exploring creamy, bold, and vegetarian options, diners can create a meal that highlights the rice while offering a diverse, satisfying, and unforgettable taste experience.
 
-**## Jheel | Best Indian Restaurant in Norwest**
+## Jheel | Best Indian Restaurant in Norwest
 
 G02/8 Century Cct, Norwest NSW 2153, Australia
 +61298947766
